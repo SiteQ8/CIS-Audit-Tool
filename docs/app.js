@@ -544,7 +544,7 @@ function loadAuditProgress() {
 
 function saveAuditProgress() {
   // Save to in-memory object only
-  // In a real application, this would save to a backend
+  // not saved to a backend yet
 }
 
 function updateProgressDisplay() {
