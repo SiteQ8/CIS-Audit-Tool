@@ -6,7 +6,7 @@
 
 > A web-based reference tool and audit checklist for implementing CIS Critical Security Controls v8.1
 
-## 🎯 Overview
+## Overview
 
 The **CIS Controls Audit Tool** is an interactive web tool designed to help security professionals, auditors, and IT teams implement and audit against the CIS Critical Security Controls v8.1. This tool serves as both a reference guide and an audit management platform for anyone wanting to apply CIS Controls in their organization.
 
@@ -22,14 +22,14 @@ The **CIS Controls Audit Tool** is an interactive web tool designed to help secu
 - ✅ **CIS Benchmarks Reference** - Information about 100+ technology benchmarks
 - ✅ **Framework Mapping** - Alignment with NIST, ISO 27001, PCI-DSS
 - ✅ **Dark Mode** - Eye-friendly interface for extended use
-- ✅ **Responsive Design** - Works seamlessly on desktop, tablet, and mobile
+- ✅ **Responsive Design** - Works on desktop, tablet, and mobile
 - ✅ **Offline Capable** - Uses localStorage for data persistence
 
-## 🚀 Live Demo
+## Live Demo
 
 **[View Live Demo](https://siteq8.github.io/CIS-Audit-Tool/)**
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 CIS-Audit-Tool/
@@ -68,7 +68,7 @@ CIS-Audit-Tool/
 └── README.md                      # This file
 ```
 
-## 🎓 What are CIS Controls?
+## What are CIS Controls?
 
 The **CIS Critical Security Controls** are a prioritized set of actions that collectively form a defense-in-depth set of best practices to mitigate the most common cyber attacks against systems and networks. 
 
@@ -86,7 +86,7 @@ The **CIS Critical Security Controls** are a prioritized set of actions that col
 | **IG2** | +74 (130 total) | Organizations with multiple departments and increased complexity |
 | **IG3** | +23 (153 total) | Enterprises with sensitive data and dedicated security teams |
 
-## 📋 The 18 CIS Controls
+## The 18 CIS Controls
 
 1. **Inventory and Control of Enterprise Assets**
 2. **Inventory and Control of Software Assets**
@@ -107,7 +107,7 @@ The **CIS Critical Security Controls** are a prioritized set of actions that col
 17. **Incident Response Management**
 18. **Penetration Testing**
 
-## 🛠️ Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -152,7 +152,7 @@ python -m http.server 8000
 3. Select "main" branch and "/docs" folder as source
 4. Your site will be published at `https://[your-username].github.io/CIS-Audit-Tool/`
 
-## 💡 Usage
+## Usage
 
 ### Conducting an Audit
 
@@ -177,7 +177,7 @@ python -m http.server 8000
 3. **Access Resources**: Visit "Resources" for implementation guides
 4. **Check Benchmarks**: Reference relevant CIS Benchmarks for your technologies
 
-## 🔧 Advanced Features
+## Advanced Features
 
 ### Data Persistence
 
@@ -198,16 +198,16 @@ Advanced filtering options:
 - **Security Function**: Identify, Protect, Detect, Respond, Recover, Governance
 - **Status**: Not Started, In Progress, Completed, Not Applicable
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions from the community! Here's how you can help:
 
 ### Ways to Contribute
 
-- 🐛 **Report Bugs**: Found a bug? [Open an issue](https://github.com/SiteQ8/CIS-Audit-Tool/issues)
-- 💡 **Suggest Features**: Have an idea? [Start a discussion](https://github.com/SiteQ8/CIS-Audit-Tool/discussions)
-- 📝 **Improve Documentation**: Help make the docs better
-- 🔧 **Submit Pull Requests**: Fix bugs or add features
+- **Report Bugs**: Found a bug? [Open an issue](https://github.com/SiteQ8/CIS-Audit-Tool/issues)
+- **Suggest Features**: Have an idea? [Start a discussion](https://github.com/SiteQ8/CIS-Audit-Tool/discussions)
+- **Improve Documentation**: Help make the docs better
+- **Submit Pull Requests**: Fix bugs or add features
 
 ### Development Setup
 
@@ -231,14 +231,14 @@ git push origin feature/your-feature-name
 # Open a Pull Request
 ```
 
-## 📚 Documentation
+## Documentation
 
 - **Getting Started Guide** - Quick start guide
 - **Implementation Guide** - Detailed implementation guidance
 - **API Reference** - Technical documentation
 - **FAQ** - Frequently asked questions
 
-## 🔗 Related Resources
+## Related Resources
 
 ### Official CIS Resources
 
@@ -259,13 +259,13 @@ git push origin feature/your-feature-name
 - [CIS Community](https://www.cisecurity.org/cis-community) - Join the CIS community
 - [SANS SEC566](https://www.sans.org/cyber-security-courses/implementing-auditing-cis-controls) - CIS Controls training
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - **Center for Internet Security (CIS)** - For developing and maintaining the CIS Controls
 - **CIS Community** - For collaborative development of security best practices
 - **Contributors** - Thank you to all who have contributed to this project
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
@@ -275,7 +275,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - This tool is not officially endorsed by the Center for Internet Security
 - All CIS Controls content is used in accordance with CIS licensing terms
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This tool is provided for reference and educational purposes. While it aims to accurately represent the CIS Controls v8.1, users should:
 
@@ -284,14 +284,14 @@ This tool is provided for reference and educational purposes. While it aims to a
 - Consult with security professionals for critical implementations
 - Keep the tool updated with the latest CIS Controls versions
 
-## 📧 Contact
+## Contact
 
 **Project Maintainer**: [@SiteQ8](https://github.com/SiteQ8)
 
 - **GitHub Issues**: [Report bugs or request features](https://github.com/SiteQ8/CIS-Audit-Tool/issues)
 - **LinkedIn**: Connect for professional inquiries
 
-## 📈 Roadmap
+## Roadmap
 
 ### Version 1.0 (Current)
 - ✅ Complete CIS Controls v8.1 coverage
@@ -301,21 +301,20 @@ This tool is provided for reference and educational purposes. While it aims to a
 - ✅ Export functionality
 
 ### Version 1.1 (Planned)
-- ⏳ PDF export for audit reports
-- ⏳ Multi-user collaboration features
-- ⏳ Integration with CIS-CAT Pro
-- ⏳ Automated compliance scoring
-- ⏳ Evidence attachment support
+- PDF export for audit reports
+- Multi-user collaboration features
+- Integration with CIS-CAT Pro
+- Automated compliance scoring
+- Evidence attachment support
 
 ### Version 2.0 (Future)
-- 🔮 Backend API for team collaboration
-- 🔮 Role-based access control
-- 🔮 Custom control frameworks
-- 🔮 Integration with SIEM tools
-- 🔮 Automated remediation suggestions
+- Backend API for team collaboration
+- Role-based access control
+- Custom control frameworks
+- Integration with SIEM tools
+- Automated remediation suggestions
 
 ---
 
-**Built with ❤️ by cybersecurity professionals, for cybersecurity professionals**
 
 *"Security is not a product, but a process." - Bruce Schneier*
